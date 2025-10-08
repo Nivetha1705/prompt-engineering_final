@@ -1,0 +1,10 @@
+{
+  "default_user": {
+    "lastQuestion": "what are the symptoms of diabetes",
+    "lastAnswer": "Question: What are the basic symptoms of diabetes?\nChain of Thought: First consider the context: Patient reports frequent urination and thirst. This provides important clues to narrow down the possibilities. Next, brainstorm the common mechanisms, causes, or possibilities that could explain this scenario based on clinical knowledge. Then, rule out options that are unlikely given the age, risk factors, or situation, and focus on the most plausible explanations. Consider what investigations, tests, or additional history might help confirm the leading possibility. Finally, integrate these findings to arrive at the most likely explanation or recommended next step.\nFinal Answer: Basic diabetes symptoms include frequent urination, excessive thirst, hunger, and fatigue."
+  },
+  "1759731282660": {
+    "lastQuestion": "what tests confirm that",
+    "lastAnswer": "Question: what tests confirm that\nPath 1: Identify missing context/subject\nPath 2: Cannot answer without specific medical condition/diagnosis\nPath 3: Request clarification on 'that'\nFinal Answer: To provide a helpful answer, please specify 'that'. I need more context regarding the medical condition, diagnosis, or symptom you are referring to."
+  }
+}
